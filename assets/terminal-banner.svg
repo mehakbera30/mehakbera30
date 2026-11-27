@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="300"
+     viewBox="0 0 1000 300">
+
+  <!-- Terminal background -->
+  <rect x="1" y="1" width="998" height="298"
+        rx="14" fill="#0D1117"
+        stroke="#30363D" stroke-width="2"/>
+
+  <!-- Title bar -->
+  <path d="M15 1 H985 Q999 1 999 15 V45 H1 V15 Q1 1 15 1"
+        fill="#21262D"/>
+
+  <!-- Window controls -->
+  <circle cx="25" cy="23" r="7" fill="#FF5F56"/>
+  <circle cx="48" cy="23" r="7" fill="#FFBD2E"/>
+  <circle cx="71" cy="23" r="7" fill="#27C93F"/>
+
+  <g font-family="Consolas, monospace">
+
+    <text x="500" y="28" text-anchor="middle"
+          font-size="14" fill="#8B949E">
+      mehak@github — bash
+    </text>
+
+    <!-- Terminal command -->
+    <text x="35" y="83" font-size="18" fill="#39D353">
+      mehak@github:~$ whoami
+    </text>
+
+    <!-- Developer name -->
+    <text x="35" y="140" font-size="46"
+          font-weight="bold" fill="#F0F6FC">
+      MEHAK BERA
+    </text>
+
+    <!-- Professional title -->
+    <text x="35" y="178" font-size="22" fill="#39D353">
+      Full-Stack Developer | Problem Solver
+    </text>
+
+    <text x="35" y="207" font-size="17" fill="#8B949E">
+      Building software that makes a difference.
+    </text>
+
+    <!-- Separator -->
+    <line x1="35" y1="226" x2="965" y2="226"
+          stroke="#30363D"/>
+
+    <!-- Status -->
+    <text x="35" y="251" font-size="16" fill="#39D353">
+      [ OK ] Developer initialized successfully.
+    </text>
+
+    <text x="35" y="279" font-size="16" fill="#39D353">
+      mehak@github:~$
+    </text>
+
+    <!-- Blinking cursor -->
+    <rect x="190" y="265" width="10" height="17"
+          fill="#39D353">
+      <animate attributeName="opacity"
+               values="1;0;1"
+               dur="1.2s"
+               repeatCount="indefinite"/>
+    </rect>
+
+  </g>
+</svg>
