@@ -17,9 +17,7 @@ Here are some ideas to get you started:
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=MEHAK%20BERA&fontSize=55&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn"/>
-
+<img width="100%" src="./assets/terminal-banner.svg" alt="Mehak Bera - Developer Terminal"/>
 <a href="https://github.com/mehakbera30">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=%24+whoami;Computer+Science+Undergraduate;Full-Stack+Developer;Data+Structures+%26+Algorithms;Building+Software+That+Matters" alt="Animated introduction"/>
 </a>
