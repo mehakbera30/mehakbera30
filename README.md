@@ -244,7 +244,7 @@ and efficient applications.
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## `$ ./snake.sh`
+
 
 ## `$ ./snake.sh`
 
