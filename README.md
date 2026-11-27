@@ -246,21 +246,18 @@ and efficient applications.
 
 ## `$ ./snake.sh`
 
-<!--
-Enable this section after configuring the contribution
-snake GitHub Actions workflow.
+## `$ ./snake.sh`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</p>
+<div align="center">
 
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
+</picture>
 
-```bash
+</div>
+
 [INFO] Contribution animation setup pending.
 ```
 
