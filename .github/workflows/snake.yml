@@ -22,9 +22,11 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+
+          # Dark Academia color palette
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#39D353
+            dist/github-contribution-grid-snake.svg?color_snake=#8B5E34&color_dots=#E8DCC8,#D5B895,#B58A5B,#8B5E34,#513822
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#F2BC79&color_dots=#211A14,#513822,#8B5E34,#C58B4D,#F2BC79
 
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
