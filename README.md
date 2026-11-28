@@ -1,343 +1,204 @@
-
-
-<!--
-**mehakbera30/mehakbera30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
-<img width="100%" src="./assets/terminal-banner.svg" alt="Mehak Bera - Developer Terminal"/>
-<a href="https://github.com/mehakbera30">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=%24+whoami;Computer+Science+Undergraduate;Full-Stack+Developer;Data+Structures+%26+Algorithms;Building+Software+That+Matters" alt="Animated introduction"/>
-</a>
 
-<br/>
+<img src="./assets/dark-academia.png" width="100%" alt="A rainy evening in a candlelit library"/>
+
+<h1>From algorithms to <i>applications.</i></h1>
+
+Software Engineering · Full-Stack Development · Problem Solving
 
 <a href="https://www.linkedin.com/in/mehak-bera-203b36304/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353"/>
+<img src="https://img.shields.io/badge/LinkedIn-211A14?style=for-the-badge&logo=linkedin&logoColor=F2BC79"/>
 </a>
 <a href="https://leetcode.com/u/ProofTonyStarkHasHeart/">
-  <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=39D353"/>
+<img src="https://img.shields.io/badge/LeetCode-211A14?style=for-the-badge&logo=leetcode&logoColor=F2BC79"/>
 </a>
 <a href="mailto:beramehak0@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=39D353"/>
+<img src="https://img.shields.io/badge/Email-211A14?style=for-the-badge&logo=gmail&logoColor=F2BC79"/>
 </a>
-
-<!-- Add resume link when available. -->
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mehakbera30&label=Profile%20Views&color=238636&style=flat-square"/>
+<img src="https://img.shields.io/badge/Open_to-Internships-596B3C?style=flat-square"/>
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+## About Me
 
-## `$ whoami`
+I'm a Computer Science undergraduate at ABES Engineering College.
+I enjoy solving algorithmic problems and building applications
+that address real-world challenges.
 
-```bash
-Name       : Mehak Bera
-Education  : B.Tech in Computer Science and Engineering
-College    : ABES Engineering College
-Interests  : Software Engineering, Full-Stack Development,
-             Data Structures & Algorithms
-Status     : Open to Internship Opportunities
-```
-
-## `$ cat about.txt`
-
-I am a Computer Science undergraduate passionate about
-building meaningful software and solving real-world problems.
-
-My interests lie in full-stack development, algorithmic
-problem-solving and software architecture. I enjoy exploring
-how different technologies work together to build reliable
-and efficient applications.
-
-- Currently building **CodeRound**, a technical interview platform.
-- Strengthening my understanding of DSA and software engineering.
-- Exploring backend development, system design and DevOps.
-- Open to internships, collaborations and open-source contributions.
+Currently, I'm working on **CodeRound**, a collaborative technical
+interview platform, while exploring backend engineering,
+system design and containerization.
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+## Tech Stack
 
-## `$ ls -la projects/`
+<div align="center">
 
-### CodeRound — Technical Interview Platform
+**Languages**
 
-> A collaborative platform designed to improve the technical
-> interview and coding assessment experience.
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts&theme=dark"/>
 
-**Status:** In Development
+**Frontend**
 
-**Engineering highlights:**
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
 
-- Real-time collaborative code editing.
-- Monaco-based code editor.
-- Technical interview workflows.
-- Coding assessments and evaluation.
-- Interview history and submission tracking.
+**Backend & Database**
 
-**Tech Stack:** React, TypeScript, Monaco Editor, Yjs , Docker
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/>
+
+**Tools & Deployment**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vercel,vscode&theme=dark"/>
+
+</div>
+
+---
+
+## Featured Projects
+
+### CodeRound
+
+<img src="https://img.shields.io/badge/Status-In_Development-C58B4D?style=flat-square"/>
+
+A collaborative technical interview platform that brings
+coding assessments, real-time collaboration and interview
+management into a single workspace.
+
+**Key features**
+
+- Real-time collaborative code editing using Yjs.
+- Monaco Editor integration.
+- Docker-based isolated code execution.
+- Automated code evaluation and test cases.
+- Interview room management.
+- Submission history and results.
+
+**Technologies**
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,docker&theme=dark"/>
 
-<!-- Add repository and live demo links after release. -->
+Monaco Editor · Yjs
+
+<!-- Add actual CodeRound screenshot and repository link here. -->
 
 ---
 
-### WithUSync — Digital Healthcare Platform
+### WithUSync
 
-> A full-stack healthcare management platform connecting
-> patients, doctors and administrators.
+<img src="https://img.shields.io/badge/Status-Deployed-596B3C?style=flat-square"/>
 
-**Engineering highlights:**
+A full-stack healthcare management platform connecting
+patients, doctors and administrators through a centralized
+digital healthcare system.
+
+**Key features**
 
 - Role-based access control.
 - Electronic health record management.
-- Secure authentication.
 - Patient and doctor dashboards.
-- Cloud-based file management.
-- Cloud deployment.
+- Authentication and authorization.
+- Cloud-based file storage.
+- Frontend and backend cloud deployment.
 
-**Tech Stack:** React, Node.js, Express, MongoDB, Cloudinary
+**Technologies**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vercel&theme=dark"/>
 
-<!-- Add verified frontend demo and repository links here. -->
+Cloudinary · Render · MongoDB Atlas
+
+<!-- Add actual WithUSync screenshot and live demo link here. -->
 
 ---
 
-### AidNexus — Collaborative Problem-Solving Platform
+### AidNexus
 
-> A team-developed platform connecting students, experts
-> and citizens to collaborate on real-world challenges.
+<img src="https://img.shields.io/badge/Type-Team_Project-C58B4D?style=flat-square"/>
 
-**Engineering highlights:**
+A collaborative platform connecting students, experts
+and citizens to identify and solve community challenges.
+
+**Key features**
 
 - Multiple user modules.
 - Problem and solution management.
 - REST API integration.
-- Database-backed application architecture.
-- Collaborative development using Git and GitHub.
+- Database-backed architecture.
+- Collaborative software development.
 
-**Tech Stack:** React, Node.js, Express, MongoDB
+**Technologies**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,git&theme=dark"/>
 
-<!-- Add AidNexus repository and demo links here. -->
+<!-- Add actual AidNexus screenshot and repository link here. -->
 
 ---
 
-<!-- ==================== TECHNICAL SKILLS ==================== -->
-
-## `$ cat skills.json`
-
-```json
-{
-  "languages": ["C", "C++", "Java", "Python", "JavaScript"],
-  "frontend": ["HTML", "CSS", "React", "Vite"],
-  "backend": ["Node.js", "Express.js"],
-  "database": ["MongoDB"],
-  "tools": ["Git", "GitHub", "Docker", "Postman", "VS Code"],
-  "deployment": ["Vercel", "Render"],
-  "exploring": ["System Design", "TypeScript", "DevOps"]
-}
-```
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js&theme=dark"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/>
-
-### Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark"/>
-
-### Deployment
-
-<img src="https://skillicons.dev/icons?i=vercel&theme=dark"/>
-
-</div>
-
----
-
-<!-- ==================== ACHIEVEMENTS ==================== -->
-
-## `$ cat achievements.txt`
-
-```bash
-[ACHIEVEMENT] LeetCode 100 Days Badge
-[ACHIEVEMENT] LeetCode 50 Days Badge
-[COMPLETED]   FutureSkills Prime - Data Analytics
-[COMPLETED]   FutureSkills Prime - JavaScript
-[COMPLETED]   FutureSkills Prime - Backend Development
-[ONGOING]     Data Structures & Algorithms
-[ONGOING]     Full-Stack Software Engineering
-```
+## Coding Journey
 
 <div align="center">
 
 <a href="https://leetcode.com/u/ProofTonyStarkHasHeart/">
-  <img width="65%" src="https://leetcard.jacoblin.cool/ProofTonyStarkHasHeart?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics"/>
+<img src="https://img.shields.io/badge/LeetCode-100_Days_Badge-C58B4D?style=for-the-badge&logo=leetcode&logoColor=F2BC79"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/ProofTonyStarkHasHeart/">
+<img width="65%" src="https://leetcard.jacoblin.cool/ProofTonyStarkHasHeart?theme=dark&font=Georgia&ext=heatmap" alt="LeetCode statistics"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-## `$ git log --stat`
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehakbera30&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mehakbera30&show_icons=true&bg_color=100E0B&title_color=F2BC79&text_color=E8DCC8&icon_color=C58B4D&border_color=514032&hide_rank=true" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehakbera30&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9" alt="Most used languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehakbera30&layout=compact&bg_color=100E0B&title_color=F2BC79&text_color=E8DCC8&border_color=514032" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=mehakbera30&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=mehakbera30&background=100E0B&border=514032&stroke=514032&ring=C58B4D&fire=F2BC79&currStreakLabel=F2BC79&currStreakNum=E8DCC8&sideNums=E8DCC8&sideLabels=E8DCC8&dates=A99A87" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-
-## `$ git activity --graph`
+## Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mehakbera30&bg_color=0D1117&color=39D353&line=39D353&point=FFFFFF&area=true&area_color=238636&hide_border=true&custom_title=Contribution%20History" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mehakbera30&bg_color=100E0B&color=E8DCC8&line=C58B4D&point=F2BC79&area=true&area_color=514032&hide_border=true&custom_title=Development%20Activity" alt="Contribution activity"/>
 
 </div>
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-
-
-## `$ ./snake.sh`
+## Contribution Snake
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/mehakbera30/mehakbera30/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
-[INFO] Contribution animation setup pending.
-```
-
 ---
-
-<!-- ==================== CURRENT FOCUS ==================== -->
-
-## `$ cat roadmap.txt`
-
-```bash
-Currently Building
-├── CodeRound
-│   ├── Collaborative code editor
-│   ├── Technical interview workflows
-│   └── Coding assessment system
-│
-Currently Learning
-├── Data Structures & Algorithms
-├── System Design
-├── Backend Engineering
-└── DevOps
-│
-Career Goals
-├── Software Engineering Internship
-├── Open Source Contributions
-└── Building Reliable Software
-```
-
----
-
-<!-- ==================== CONTACT ==================== -->
-
-## `$ cat contact.txt`
 
 <div align="center">
 
-**Open to internship opportunities, technical collaborations
-and meaningful conversations.**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/mehak-bera-203b36304/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353"/>
-</a>
-
-<a href="https://leetcode.com/u/ProofTonyStarkHasHeart/">
-  <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=39D353"/>
-</a>
-
-<a href="mailto:beramehak0@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=39D353"/>
-</a>
-
-<a href="https://github.com/mehakbera30">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39D353"/>
-</a>
-
-<!-- Add resume badge once the public resume URL is available. -->
+<i>Still learning, still building.</i>
 
 </div>
-
----
-
-<!-- ==================== FOOTER ==================== -->
-
-<div align="center">
-
-```bash
-$ echo "Build with purpose. Learn with curiosity."
-Build with purpose. Learn with curiosity.
-
-$ echo "Thanks for visiting my profile!"
-Thanks for visiting my profile!
-
-$ exit
-Process finished with exit code 0.
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=39D353&center=true&vCenter=true&width=500&lines=Always+Learning...;Always+Building...;See+You+In+The+Next+Commit!" alt="Footer animation"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=120&section=footer"/>
-
-</div>
-
-<!-- ==================== END OF README ==================== -->
