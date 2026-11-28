@@ -1,0 +1,94 @@
+name: Generate Activity Graph
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate activity graph
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p generated
+
+          gh api graphql \
+            -f query='
+              query {
+                user(login: "mehakbera30") {
+                  contributionsCollection {
+                    contributionCalendar {
+                      weeks {
+                        contributionDays {
+                          date
+                          contributionCount
+                        }
+                      }
+                    }
+                  }
+                }
+              }' > contributions.json
+
+          python3 - <<'PY'
+          import json
+
+          with open("contributions.json") as f:
+              data = json.load(f)
+
+          weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          days = [d for w in weeks for d in w["contributionDays"]][-30:]
+          counts = [d["contributionCount"] for d in days]
+
+          maximum = max(max(counts), 1)
+          points = []
+
+          for i, count in enumerate(counts):
+              x = 60 + i * 880 / max(len(counts)-1, 1)
+              y = 240 - count / maximum * 160
+              points.append((x, y))
+
+          line = " ".join(f"{x},{y}" for x, y in points)
+          area = f"60,240 {line} 940,240"
+
+          svg = [
+              '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310">',
+              '<rect width="1000" height="310" rx="12" fill="#100E0B"/>',
+              '<text x="500" y="35" text-anchor="middle" font-family="Georgia" font-size="23" fill="#F2BC79">Development Activity</text>',
+              '<text x="500" y="58" text-anchor="middle" font-family="Georgia" font-size="13" fill="#E8DCC8">Last 30 Days</text>'
+          ]
+
+          for i in range(5):
+              y = 80 + i * 40
+              svg.append(f'<line x1="60" y1="{y}" x2="940" y2="{y}" stroke="#514032" stroke-dasharray="4 5"/>')
+
+          svg.append(f'<polygon points="{area}" fill="#8B5E34" opacity="0.22"/>')
+          svg.append(f'<polyline points="{line}" fill="none" stroke="#C58B4D" stroke-width="2.5" stroke-linejoin="round"/>')
+
+          for x, y in points:
+              svg.append(f'<circle cx="{x}" cy="{y}" r="3.5" fill="#F2BC79"/>')
+
+          svg.append(f'<text x="500" y="285" text-anchor="middle" font-family="Georgia" font-size="16" fill="#E8DCC8">{sum(counts)} contributions in the last 30 days</text>')
+          svg.append('</svg>')
+
+          with open("generated/activity.svg", "w") as f:
+              f.write("\n".join(svg))
+          PY
+
+      - name: Publish activity graph
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: activity
+          build_dir: generated
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
