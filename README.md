@@ -175,17 +175,11 @@ and citizens to identify and solve community challenges.
 
 ## Contribution Activity
 
-## Contribution Activity
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mehakbera30&theme=github-compact&bg_color=100E0B&color=E8DCC8&line=C58B4D&point=F2BC79&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+</p>
 
-<div align="center">
-
-<a href="https://github.com/mehakbera30">
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mehakbera30&bg_color=100E0B&color=E8DCC8&line=C58B4D&point=F2BC79&area=true&area_color=8B5E34&hide_border=true&custom_title=Development%20Activity"
-    alt="GitHub Contribution Activity"/>
-</a>
-
-</div>
+---
 
 ---
 
