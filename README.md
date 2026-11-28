@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/dark-academia.png" width="100%" alt="A rainy evening in a candlelit library"/>
+<img src="./assets/Rainy Dark Academia Study Nook (1).png" width="100%" alt="A rainy evening in a candlelit library"/>
 
 <h1>From algorithms to <i>applications.</i></h1>
 
